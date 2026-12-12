@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://boxrigidprop01"]
+[gd_scene format=3 uid="uid://cku2dtcoy87wu"]
 
 [ext_resource type="Texture2D" uid="uid://bu5vxifqpqkxn" path="res://icon.svg" id="1_icon"]
 
@@ -9,14 +9,14 @@ bounce = 0.2
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_box"]
 size = Vector2(50, 50)
 
-[node name="RigidBox" type="RigidBody2D"]
+[node name="RigidBox" type="RigidBody2D" unique_id=235340993]
 physics_material_override = SubResource("PhysicsMaterial_box")
 contact_monitor = true
 max_contacts_reported = 4
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=314349855]
 shape = SubResource("RectangleShape2D_box")
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=770392985]
 scale = Vector2(0.39, 0.39)
 texture = ExtResource("1_icon")
