@@ -1,0 +1,105 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" uid="uid://deoak01ykx77a" path="res://assets/enemy/slime.png" id="1_slime_tex"]
+[ext_resource type="Script" uid="uid://bnjiu47eyoyn8" path="res://scripts/slime.gd" id="2_slime_script"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_atk_0"]
+atlas = ExtResource("1_slime_tex")
+region = Rect2(0, 96, 92, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_atk_1"]
+atlas = ExtResource("1_slime_tex")
+region = Rect2(92, 96, 92, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_atk_2"]
+atlas = ExtResource("1_slime_tex")
+region = Rect2(184, 96, 92, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_atk_3"]
+atlas = ExtResource("1_slime_tex")
+region = Rect2(276, 96, 92, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_atk_4"]
+atlas = ExtResource("1_slime_tex")
+region = Rect2(0, 192, 92, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_atk_5"]
+atlas = ExtResource("1_slime_tex")
+region = Rect2(92, 192, 92, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_idle_0"]
+atlas = ExtResource("1_slime_tex")
+region = Rect2(0, 0, 92, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_idle_1"]
+atlas = ExtResource("1_slime_tex")
+region = Rect2(92, 0, 92, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_idle_2"]
+atlas = ExtResource("1_slime_tex")
+region = Rect2(184, 0, 92, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_idle_3"]
+atlas = ExtResource("1_slime_tex")
+region = Rect2(276, 0, 92, 96)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_slime"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_atk_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_atk_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_atk_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_atk_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_atk_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_atk_5")
+}],
+"loop": false,
+"name": &"green_attack",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_idle_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_idle_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_idle_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_idle_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_idle_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_idle_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_idle_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_idle_0")
+}],
+"loop": true,
+"name": &"green_idle",
+"speed": 10.0
+}]
+
+[node name="Slime" type="AnimatedSprite2D" groups=["slime"]]
+scale = Vector2(-1, 1)
+sprite_frames = SubResource("SpriteFrames_slime")
+animation = &"green_idle"
+script = ExtResource("2_slime_script")

@@ -12,6 +12,8 @@ var is_dead: bool = false
 var is_attacking: bool = false
 
 func _ready() -> void:
+	if not is_in_group(&"slime"):
+		add_to_group(&"slime")
 	if sprite_frames != null:
 		if sprite_frames.has_animation(&"green_attack"):
 			sprite_frames.set_animation_loop(&"green_attack", false)

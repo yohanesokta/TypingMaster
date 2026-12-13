@@ -33,6 +33,9 @@ Dokumentasi ini menjelaskan arsitektur implementasi teknis untuk game TypingMast
 8. [RigidBody2D & Physics Props](rigid_bodies.md)
    - Pembuatan dan integrasi objek `RigidBody2D`
    - Respon tumbukan dan transfer gaya dari Player
+9. [Enemy Spawner Loop](enemy_spawner.md)
+   - Pemunculan musuh (`Slime`) secara terus-menerus di depan kamera
+   - Scene musuh reusable (`scenes/slime.tscn`) dan pembersihan musuh di luar layar
 
 ## Struktur Proyek
 
@@ -58,17 +61,20 @@ TypingMaster/
 │   ├── ui_and_fonts.md
 │   ├── slime.md
 │   ├── dool_combat.md
+│   ├── enemy_spawner.md
 │   ├── player.md
 │   ├── camera.md
 │   ├── background_loop.md
 │   └── rigid_bodies.md
 ├── scenes/
 │   ├── background_segment.tscn
-│   └── rigid_box.tscn
+│   ├── rigid_box.tscn
+│   └── slime.tscn
 ├── scripts/
 │   ├── background_loop.gd
 │   ├── camera_controller.gd
 │   ├── dool.gd
+│   ├── enemy_spawner.gd
 │   ├── keycap_prompt.gd
 │   ├── player.gd
 │   ├── slime.gd
