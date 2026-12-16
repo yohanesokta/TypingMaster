@@ -1,7 +1,7 @@
 class_name CameraController
 extends Camera2D
 
-@export var speed: float = 200.0
+@export var speed: float = 260.0
 
 var is_paused: bool = false
 

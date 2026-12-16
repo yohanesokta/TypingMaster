@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://gh8owfg32q7j"
-path="res://.godot/imported/dool-hit.png-37ff9756bf39caa46a7c3c174bb4475b.ctex"
+uid="uid://difsjg431wv4c"
+path="res://.godot/imported/attack.png-f83836a5c566664c6f75696d1f0d6b67.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/enemy/dool-hit.png"
-dest_files=["res://.godot/imported/dool-hit.png-37ff9756bf39caa46a7c3c174bb4475b.ctex"]
+source_file="res://assets/enemy/Mob/Slime/attack.png"
+dest_files=["res://.godot/imported/attack.png-f83836a5c566664c6f75696d1f0d6b67.ctex"]
 
 [params]
 

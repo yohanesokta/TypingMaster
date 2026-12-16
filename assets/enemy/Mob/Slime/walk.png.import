@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://deoak01ykx77a"
-path="res://.godot/imported/slime.png-52aacff3041368ff4dd46a893d1c944a.ctex"
+uid="uid://ctviffpnchqf2"
+path="res://.godot/imported/walk.png-9eac49629da411ddd4215cb4df7f12da.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/enemy/slime.png"
-dest_files=["res://.godot/imported/slime.png-52aacff3041368ff4dd46a893d1c944a.ctex"]
+source_file="res://assets/enemy/Mob/Slime/walk.png"
+dest_files=["res://.godot/imported/walk.png-9eac49629da411ddd4215cb4df7f12da.ctex"]
 
 [params]
 

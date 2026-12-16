@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://5y3ek1elupb0"
-path="res://.godot/imported/breaking-dool.png-f87ac699ff42581ccbc71f6f6bd6ecc6.ctex"
+uid="uid://tprsh3hsghvv"
+path="res://.godot/imported/death.png-8601c49eee069b1c31acebc5c914f772.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/enemy/breaking-dool.png"
-dest_files=["res://.godot/imported/breaking-dool.png-f87ac699ff42581ccbc71f6f6bd6ecc6.ctex"]
+source_file="res://assets/enemy/Mob/Bat/death.png"
+dest_files=["res://.godot/imported/death.png-8601c49eee069b1c31acebc5c914f772.ctex"]
 
 [params]
 

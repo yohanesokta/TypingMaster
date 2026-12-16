@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://djlnaarlvlwg0"
-path="res://.godot/imported/Run 2.png-0525096686af480e958333da985279eb.ctex"
+uid="uid://cipfwfb145xvg"
+path="res://.godot/imported/BREAKING 1.png-7b2e7834f49e78392e63e7ade33469ba.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/character/RED_SAMURAI/Run 2.png"
-dest_files=["res://.godot/imported/Run 2.png-0525096686af480e958333da985279eb.ctex"]
+source_file="res://assets/enemy/training_doll/BREAKING 1.png"
+dest_files=["res://.godot/imported/BREAKING 1.png-7b2e7834f49e78392e63e7ade33469ba.ctex"]
 
 [params]
 

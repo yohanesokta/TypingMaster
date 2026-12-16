@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://0ly0dd5mmcby"
-path="res://.godot/imported/Attack.png-2ad2c3792eef8f0fc43d01afc7c6b6ad.ctex"
+uid="uid://cqobpealqdot"
+path="res://.godot/imported/death.png-b1f156a1c69ac883e5d9f0323c3f81ad.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/character/RED_SAMURAI/Attack.png"
-dest_files=["res://.godot/imported/Attack.png-2ad2c3792eef8f0fc43d01afc7c6b6ad.ctex"]
+source_file="res://assets/enemy/Mob/Slime/death.png"
+dest_files=["res://.godot/imported/death.png-b1f156a1c69ac883e5d9f0323c3f81ad.ctex"]
 
 [params]
 

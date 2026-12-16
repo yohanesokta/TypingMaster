@@ -44,10 +44,10 @@ func _ready() -> void:
 	panel.anchor_right = 0.5
 	panel.anchor_top = 0.0
 	panel.anchor_bottom = 0.0
-	panel.offset_left = -360.0
-	panel.offset_right = 360.0
-	panel.offset_top = 24.0
-	panel.offset_bottom = 96.0
+	panel.offset_left = -160.0
+	panel.offset_right = 540.0
+	panel.offset_top = 18.0
+	panel.offset_bottom = 86.0
 	
 	panel.visible = false
 

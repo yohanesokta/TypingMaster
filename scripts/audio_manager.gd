@@ -142,7 +142,7 @@ func _on_slime_defeated() -> void:
 func _on_player_animation_changed() -> void:
 	if player_sprite == null:
 		return
-	if player_sprite.animation == attack_animation_name:
+	if player_sprite.animation == attack_animation_name or player_sprite.animation == &"Attack2":
 		play_slash_sfx()
 
 func _on_bgm_finished() -> void:

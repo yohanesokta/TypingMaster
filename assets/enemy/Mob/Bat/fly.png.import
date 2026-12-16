@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b3tex3m77p8ve"
-path="res://.godot/imported/samurai.png-efa8b16ce9c13b4784f244360be15626.ctex"
+uid="uid://do20ap4sk1bbg"
+path="res://.godot/imported/fly.png-03e91d57d37e36521730d5eda1fe20b5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/character/BLUE_SAMURAI/samurai.png"
-dest_files=["res://.godot/imported/samurai.png-efa8b16ce9c13b4784f244360be15626.ctex"]
+source_file="res://assets/enemy/Mob/Bat/fly.png"
+dest_files=["res://.godot/imported/fly.png-03e91d57d37e36521730d5eda1fe20b5.ctex"]
 
 [params]
 

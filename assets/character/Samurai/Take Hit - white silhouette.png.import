@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cv744m288pcsl"
-path="res://.godot/imported/Idle.png-5fce87e178d8675a26e20547f7b9066b.ctex"
+uid="uid://bufjec6gyptml"
+path="res://.godot/imported/Take Hit - white silhouette.png-2e1e7990796b5d8fa2dd336af7e67212.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/character/RED_SAMURAI/Idle.png"
-dest_files=["res://.godot/imported/Idle.png-5fce87e178d8675a26e20547f7b9066b.ctex"]
+source_file="res://assets/character/Samurai/Take Hit - white silhouette.png"
+dest_files=["res://.godot/imported/Take Hit - white silhouette.png-2e1e7990796b5d8fa2dd336af7e67212.ctex"]
 
 [params]
 

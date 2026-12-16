@@ -1,0 +1,308 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" uid="uid://dnxobov3cohgt" path="res://assets/enemy/Mob/Bat/attack.png" id="1_attack"]
+[ext_resource type="Texture2D" uid="uid://tprsh3hsghvv" path="res://assets/enemy/Mob/Bat/death.png" id="2_death"]
+[ext_resource type="Texture2D" uid="uid://cyqs65ew0h80q" path="res://assets/enemy/Mob/Bat/fall.png" id="3_fall"]
+[ext_resource type="Texture2D" uid="uid://fxirad3vsmow" path="res://assets/enemy/Mob/Bat/fly-to-fall.png" id="4_fly_to_fall"]
+[ext_resource type="Texture2D" uid="uid://do20ap4sk1bbg" path="res://assets/enemy/Mob/Bat/fly.png" id="5_fly"]
+[ext_resource type="Texture2D" uid="uid://byovckhkuitvv" path="res://assets/enemy/Mob/Bat/hurt.png" id="6_hurt"]
+[ext_resource type="Script" path="res://scripts/bat.gd" id="7_bat_script"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_atk_0"]
+atlas = ExtResource("1_attack")
+region = Rect2(0, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_atk_1"]
+atlas = ExtResource("1_attack")
+region = Rect2(87, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_atk_2"]
+atlas = ExtResource("1_attack")
+region = Rect2(174, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_atk_3"]
+atlas = ExtResource("1_attack")
+region = Rect2(261, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_atk_4"]
+atlas = ExtResource("1_attack")
+region = Rect2(348, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_atk_5"]
+atlas = ExtResource("1_attack")
+region = Rect2(435, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_atk_6"]
+atlas = ExtResource("1_attack")
+region = Rect2(522, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_atk_7"]
+atlas = ExtResource("1_attack")
+region = Rect2(609, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_atk_8"]
+atlas = ExtResource("1_attack")
+region = Rect2(696, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_atk_9"]
+atlas = ExtResource("1_attack")
+region = Rect2(783, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_atk_10"]
+atlas = ExtResource("1_attack")
+region = Rect2(870, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_death_0"]
+atlas = ExtResource("2_death")
+region = Rect2(0, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_death_1"]
+atlas = ExtResource("2_death")
+region = Rect2(87, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_death_2"]
+atlas = ExtResource("2_death")
+region = Rect2(174, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_death_3"]
+atlas = ExtResource("2_death")
+region = Rect2(261, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_fall_0"]
+atlas = ExtResource("3_fall")
+region = Rect2(0, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_fall_1"]
+atlas = ExtResource("3_fall")
+region = Rect2(87, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_fall_2"]
+atlas = ExtResource("3_fall")
+region = Rect2(174, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_fall_3"]
+atlas = ExtResource("3_fall")
+region = Rect2(261, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_fall_4"]
+atlas = ExtResource("3_fall")
+region = Rect2(348, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_ftf_0"]
+atlas = ExtResource("4_fly_to_fall")
+region = Rect2(0, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_ftf_1"]
+atlas = ExtResource("4_fly_to_fall")
+region = Rect2(87, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_ftf_2"]
+atlas = ExtResource("4_fly_to_fall")
+region = Rect2(174, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_fly_0"]
+atlas = ExtResource("5_fly")
+region = Rect2(0, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_fly_1"]
+atlas = ExtResource("5_fly")
+region = Rect2(87, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_fly_2"]
+atlas = ExtResource("5_fly")
+region = Rect2(174, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_fly_3"]
+atlas = ExtResource("5_fly")
+region = Rect2(261, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_fly_4"]
+atlas = ExtResource("5_fly")
+region = Rect2(348, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_fly_5"]
+atlas = ExtResource("5_fly")
+region = Rect2(435, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_fly_6"]
+atlas = ExtResource("5_fly")
+region = Rect2(522, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_fly_7"]
+atlas = ExtResource("5_fly")
+region = Rect2(609, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_fly_8"]
+atlas = ExtResource("5_fly")
+region = Rect2(696, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_fly_9"]
+atlas = ExtResource("5_fly")
+region = Rect2(783, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_fly_10"]
+atlas = ExtResource("5_fly")
+region = Rect2(870, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_hurt_0"]
+atlas = ExtResource("6_hurt")
+region = Rect2(0, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_hurt_1"]
+atlas = ExtResource("6_hurt")
+region = Rect2(87, 0, 87, 87)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bat_hurt_2"]
+atlas = ExtResource("6_hurt")
+region = Rect2(174, 0, 87, 87)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bat"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_atk_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_atk_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_atk_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_atk_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_atk_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_atk_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_atk_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_atk_7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_atk_8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_atk_9")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_atk_10")
+}],
+"loop": false,
+"name": &"attack",
+"speed": 14.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_death_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_death_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_death_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_death_3")
+}],
+"loop": false,
+"name": &"death",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_fall_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_fall_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_fall_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_fall_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_fall_4")
+}],
+"loop": true,
+"name": &"fall",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_fly_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_fly_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_fly_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_fly_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_fly_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_fly_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_fly_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_fly_7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_fly_8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_fly_9")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_fly_10")
+}],
+"loop": true,
+"name": &"fly",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_ftf_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_ftf_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_ftf_2")
+}],
+"loop": false,
+"name": &"fly_to_fall",
+"speed": 14.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_hurt_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_hurt_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bat_hurt_2")
+}],
+"loop": false,
+"name": &"hurt",
+"speed": 12.0
+}]
+
+[node name="Bat" type="AnimatedSprite2D" groups=["bat", "enemy"]]
+texture_filter = 1
+scale = Vector2(-1.6, 1.6)
+sprite_frames = SubResource("SpriteFrames_bat")
+animation = &"fly"
+script = ExtResource("7_bat_script")
